@@ -9,4 +9,7 @@ pour l'installer il faut que vous le glisser dans votre dossier pluggin sur robl
 ou le télécharger sur la toolbox de roblox studio
 (https://create.roblox.com/store/asset/96537126991006/BlocsFR)
 
-dev par chikenStudioBy
+dev par le groupe chikenStudioBy (un groupe de dev indépendant qui on parfois le temps de dev un peu)
+
+inpecteurG
+nexear0
